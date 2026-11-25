@@ -351,24 +351,22 @@ The main areas of study include:
 
 ### Kleber Vales
 
-Email: klebervales.dev@gmail.com  
-LinkedIn: www.linkedin.com/in/kleber-vales
+📧 Email: klebervales.dev@gmail.com  
+🔗 LinkedIn: [linkedin.com/in/kleber-vales](https://www.linkedin.com/in/kleber-vales)
 
 **Java & Spring Software Engineer**
 
-| Cloud | DevOps | Architectures | Generative AI | Methodologies |
+`DevOps` | `Cloud` | `Generative AI` | `Software Architecture` | `Agile Methodologies`
 
-### 🎓 Education
+🎓 **Bachelor's Degree in Computer Science**  
+🎓 **MBA in Web Software Development**
 
-**Bachelor's Degree in Computer Science**  
-**MBA in Web Software Development**
+**CERTIFICATIONS**
 
-### Certifications
+🏆 **OCI 2025 – DevOps Professional | Generative AI Professional**  
+🏆 **OCI Architect Associate**  
+🏆 **OCA – Java SE 7 Programmer | MTA – Software Development Fundamentals**  
+🏆 **OCI AI Foundations Associate | Agentic AI Certified Fundations Associate**  
+🏆 **Scrum Fundamentals Certified (SFC™)**
 
-🏆 **Oracle Cloud Infrastructure 2025 – DevOps Professional**  
-🏆 **Oracle Cloud Infrastructure 2025 – Generative AI Professional**  
-🏆 **Oracle Certified Associate – Java SE 7 Programmer**  
-🏆 **Microsoft MTA – Software Development Fundamentals**  
-🏆 **Scrum Fundamentals Certified (SFC™)**  
-🏆 **Agentic AI Certified Foundations Associate**  
-🏆 **OCI AI Foundations Associate**
+
