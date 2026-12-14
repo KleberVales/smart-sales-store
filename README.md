@@ -367,4 +367,4 @@ The main areas of study include:
 🏆 **OCI Architect Associate**  
 🏆 **OCA – Java SE 7 Programmer | MTA – Software Development Fundamentals**  
 🏆 **OCI AI Foundations Associate | Agentic AI Certified Foundations Associate**  
-🏆 **Scrum Fundamentals
+🏆 **Scrum
